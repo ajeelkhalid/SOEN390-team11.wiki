@@ -10,6 +10,7 @@ system was built using:
 * A react frontend,
 * An Spring
 * A PostgreSQL database.
+
 Assignment 1
 * First, We select a Project Management tool like JIRA to manage and create the sprint.
 * We analyze functional requirements from project documentation to create the sprint design.
